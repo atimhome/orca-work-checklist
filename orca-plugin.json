@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 2,
+  "id": "work-checklist",
+  "name": "Work Checklist",
+  "version": "0.2.0",
+  "description": "A to-do checklist in the right sidebar: tick items yourself, and click one to send its command to a chat or hand it to a new agent. 右側邊欄的待辦清單：可以自己勾選，點項目就把指令送進對話或交給新的 agent。",
+  "license": "MIT",
+  "repository": "https://github.com/atimhome/orca-work-checklist",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "work-checklist",
+        "title": "Work Checklist",
+        "icon": "check",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    }
+  ]
+}
