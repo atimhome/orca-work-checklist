@@ -2,10 +2,27 @@
   "manifestVersion": 2,
   "id": "work-checklist",
   "name": "Work Checklist",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A to-do checklist in the right sidebar: tick items yourself, and click one to send its command to a chat or hand it to a new agent. 右側邊欄的待辦清單：可以自己勾選，點項目就把指令送進對話或交給新的 agent。",
   "license": "MIT",
   "repository": "https://github.com/atimhome/orca-work-checklist",
+  "icon": "media/icon.png",
+  "cover": {
+    "path": "media/cover.png",
+    "alt": "The Work Checklist panel in English and in Traditional Chinese, showing the built-in sample list"
+  },
+  "screenshots": [
+    {
+      "path": "media/screenshot-languages.png",
+      "alt": "The panel in English and in Traditional Chinese, each showing the sample list in its language",
+      "caption": "English and Traditional Chinese"
+    },
+    {
+      "path": "media/screenshot-themes.png",
+      "alt": "The same panel in Orca's dark theme and in its light theme",
+      "caption": "Dark and light themes"
+    }
+  ],
   "engines": {
     "orca": ">=1.4.246"
   },
